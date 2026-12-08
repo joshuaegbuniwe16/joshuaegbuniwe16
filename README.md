@@ -1,16 +1,28 @@
-## Hi there 👋
+# Joshua Egbuniwe
+Analytics Engineer | AI Automation | London
 
-<!--
-**joshuaegbuniwe16/joshuaegbuniwe16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build data pipelines, dashboards and AI automations that replace manual work.
+Co-founder of Niqence Ltd.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Job Market Data Pipeline
+Python · PostgreSQL · REST APIs
+Pulls UK data job listings from the Reed and Adzuna APIs into Postgres, with run logging.
+[View repo](link coming soon)
+
+### Medical Referral Pipeline
+Supabase · Twilio · synthetic patient data
+GDPR-first referral tracking pipeline for a private practice, built on synthetic data. Stores reference IDs only, never patient details.
+[View repo](link coming soon)
+
+### AI Lead Scoring Agent
+Claude Code · web scraping
+Scans and scores 40 kitchen and bathroom fitters a day, reviewing each company's website and systems, rating them 1 to 10 on fit and outputting a ranked call sheet for sales.
+[View repo](link coming soon)
+
+## Skills
+SQL · Python · Power BI · ETL/ELT · Data Modelling · Claude Code · MCP · Git
+
+## Contact
+JoshuaEgbuniwe16@Gmail.com · [LinkedIn](https://www.linkedin.com/in/joshua-egbuniwe-891847251/)
