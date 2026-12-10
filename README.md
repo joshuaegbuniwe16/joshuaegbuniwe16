@@ -11,14 +11,14 @@ Python · PostgreSQL · SQL · REST APIs · GitHub Actions
 Daily ETL pipeline that pulls ~2,000 UK data job listings from the Reed and Adzuna APIs, deduplicates them across sources, geocodes each location, calculates commute times via the TfL API, and ranks roles with a SQL scoring model.
 [View repo](https://github.com/joshuaegbuniwe16/Job-search-pipeline)
 
+### Trades Lead Generator
+Python · Google Places API · CSV · GitHub Actions
+Weekday ETL pipeline that turns Google Maps listings into a ranked sales call sheet for Niqence. Filters out chains, scores prospects, audits each website for problems, de-duplicates and brings back follow-ups. Produced 35 call sheets covering about 900 businesses.
+[View repo](https://github.com/joshuaegbuniwe16/trades-lead-generator)
+
 ### Medical Referral Pipeline
 Supabase · Twilio · synthetic patient data
 GDPR-first referral tracking pipeline for a private practice, built on synthetic data. Stores reference IDs only, never patient details.
-[View repo](link coming soon)
-
-### AI Lead Scoring Agent
-Claude Code · web scraping
-Scans and scores 40 kitchen and bathroom fitters a day, reviewing each company's website and systems, rating them 1 to 10 on fit and outputting a ranked call sheet for sales.
 [View repo](link coming soon)
 
 ## Skills
