@@ -7,9 +7,9 @@ Co-founder of Niqence Ltd.
 ## Projects
 
 ### Job Market Data Pipeline
-Python · PostgreSQL · REST APIs
-Pulls UK data job listings from the Reed and Adzuna APIs into Postgres, with run logging.
-[View repo]([link coming soon](https://github.com/joshuaegbuniwe16/Job-search-pipeline))
+Python · PostgreSQL · SQL · REST APIs · GitHub Actions
+Daily ETL pipeline that pulls ~2,000 UK data job listings from the Reed and Adzuna APIs, deduplicates them across sources, geocodes each location, calculates commute times via the TfL API, and ranks roles with a SQL scoring model.
+[View repo](https://github.com/joshuaegbuniwe16/Job-search-pipeline)
 
 ### Medical Referral Pipeline
 Supabase · Twilio · synthetic patient data
