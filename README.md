@@ -17,9 +17,14 @@ Weekday ETL pipeline that turns Google Maps listings into a ranked sales call sh
 [View repo](https://github.com/joshuaegbuniwe16/trades-lead-generator)
 
 ### Medical Referral Pipeline
-Supabase · Twilio · synthetic patient data
-GDPR-first referral tracking pipeline for a private practice, built on synthetic data. Stores reference IDs only, never patient details.
-[View repo](link coming soon)
+Python · SQL · pandas · star schema · pytest · GitHub Actions
+GDPR-first referral tracking pipeline for a private practice, built on synthetic data. Cleans messy referral exports into a star schema, reports booking rates and no-shows with and without SMS reminders, and runs 8 data quality checks on every run, including one that fails if any personal data is stored.
+[View repo](https://github.com/joshuaegbuniwe16/medical-referral-pipeline)
+
+### Fitter Enquiry Follow-up Automation
+Python · SQL · rules engine · pytest · GitHub Actions
+Automated follow-up system for kitchen and bathroom fitters: instant replies to every enquiry, survey and quote chasers that cancel themselves once a customer moves forward, and review requests after the job. Demo on simulated data, built for Supabase and Twilio in production.
+[View repo](https://github.com/joshuaegbuniwe16/fitter-enquiry-automation)
 
 ## Skills
 SQL · Python · Power BI · ETL/ELT · Data Modelling · Claude Code · MCP · Git
